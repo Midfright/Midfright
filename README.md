@@ -9,8 +9,7 @@ BS Computer Science, University of the Philippines Diliman.
   MediaPipe Pose, OpenCV, Streamlit. Group project for CS 176.
 - **vehicle-accident-detection** — accident detection webapp
   using YOLO. Group project.
-- **puzzle-filter-game** — puzzle game with OpenCV filters.
-  JavaScript.
+- **cv-gap-analysis** — React, Vite, Claude Code, Gemini API Key - personal exploration and tool to compare matching features between CV and job descriptions
 
 **Not here:** my internship work at UP Diliman's Natural Sciences
 Research Institute, an internal ticketing and approval system
